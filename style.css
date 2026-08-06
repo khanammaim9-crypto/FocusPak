@@ -1,0 +1,10 @@
+body {font-family: Arial; background: #f0f8ff; display: flex; justify-content: center; padding-top: 50px;}
+.container {background: white; padding: 30px; border-radius: 15px; width: 400px; text-align: center; box-shadow: 0 4px 10px gray;}
+h1 {color: #0047AB;}
+input {width: 70%; padding: 10px; border: 2px solid #0047AB; border-radius: 5px;}
+button {padding: 10px; background: #0047AB; color: white; border: none; border-radius: 5px; margin: 5px; cursor: pointer;}
+ul {padding: 0;}
+li {background: #e6f0ff; margin: 8px 0; padding: 10px; list-style: none; border-radius: 5px;}
+body.dark {background: #1a1a2e; color: white;} 
+body.dark .container {background: #16213e;}
+body.dark li {background: #0f3460;}
